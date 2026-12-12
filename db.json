@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "id": "3",
+      "name": "Iced-coffee",
+      "description": "Espresso blended with ice-cold milk and topped with ice-cubes",
+      "price": 650,
+      "image": ""
+    },
+    {
+      "name": "Mocha",
+      "description": "Chocolate flavoured coffee",
+      "price": 450,
+      "image": "",
+      "id": "_ulvSHm-xHM"
+    },
+    {
+      "name": "machiato",
+      "description": "chocolate syrup flavoured coffee",
+      "price": 300,
+      "image": "https://example.com/coffee.jpg",
+      "id": "EAeHpzrrzXY"
+    },
+    {
+      "name": "Espresso",
+      "description": "Black and Bold, freshly brewed.",
+      "price": 350,
+      "image": "",
+      "id": "pC9LGcgc8kA"
+    },
+    {
+      "name": "Cappuccino",
+      "description": "Tasty coffee topped with creamy milk",
+      "price": 550,
+      "image": "",
+      "id": "W6O-BR6uW98"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
